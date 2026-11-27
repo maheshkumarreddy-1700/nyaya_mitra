@@ -1,0 +1,21 @@
+{
+  "name": "nyayamitra-node",
+  "version": "1.0.0",
+  "description": "NyayaMitra backend: Node.js + Express + Supabase PostgreSQL",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "init-db": "node --no-warnings initDb.js",
+    "start": "node --no-warnings server.js",
+    "dev": "node --no-warnings --watch server.js",
+    "test": "node --no-warnings test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.0",
+    "pdf-parse": "1.1.1",
+    "pg": "^8.16.3"
+  }
+}

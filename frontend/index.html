@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NyayaMitra</title>
+<style>
+:root{--bg:#faf8f4;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e3dfd6;--acc:#1f5f4a;--accbg:#e6f1ec;--warn:#fff4dc;--warnink:#6a4b00;--me:#1f5f4a;--code:#f3f1ec;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#17181a;--card:#222426;--ink:#ececec;--mute:#9a9aa0;--line:#35373a;--acc:#6fcaa5;--accbg:#1f3029;--warn:#3a3012;--warnink:#f1d68a;--me:#2f7a60;--code:#2a2c2f;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.app{display:grid;grid-template-columns:280px 1fr;min-height:100vh}
+aside{border-right:1px solid var(--line);padding:16px;background:var(--card);display:flex;flex-direction:column;gap:8px;max-height:100vh;overflow-y:auto}
+aside h1{margin:0;font-size:22px}aside h3{margin:14px 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.btn{display:block;width:100%;text-align:center;padding:9px 12px;border-radius:10px;border:0;background:var(--acc);color:var(--bg);font:inherit;font-weight:600;font-size:14px;cursor:pointer}
+.btn.alt{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+.hi{display:flex;gap:6px;margin:4px 0}
+.ho{flex:1;min-width:0;text-align:left;padding:7px 9px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;cursor:pointer;display:flex;flex-direction:column}
+.ho span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ho small{color:var(--mute);font-size:12px}
+.hi.on .ho{border-color:var(--acc)}
+.hd{border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:8px;padding:0 9px;cursor:pointer}
+#docstat{font-size:13px;color:var(--mute)}
+.content{display:flex;flex-direction:column;max-height:100vh}
+nav{display:flex;gap:8px;padding:12px 20px;border-bottom:1px solid var(--line)}
+nav button{padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+nav button.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.tab{flex:1;overflow-y:auto;padding:20px}.wrap{max-width:760px;margin:0 auto}
+.sub{color:var(--mute);margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:14px;cursor:pointer}
+.chip.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.msg{margin:12px 0;display:flex}.msg.me{justify-content:flex-end}
+.bub{max-width:100%;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.me .bub{background:var(--me);color:#fff;border-color:var(--me);max-width:85%}
+.bub h4{margin:12px 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--acc)}
+.bub p{margin:0 0 8px}.bub ol{margin:0;padding-left:20px}
+.src{display:inline-block;background:var(--accbg);color:var(--acc);padding:2px 9px;border-radius:99px;font-size:13px;margin:2px 4px 2px 0}
+.q{margin:0 0 8px;padding-left:10px;border-left:3px solid var(--acc)}
+.disc{margin-top:12px;padding:8px 10px;border-radius:8px;background:var(--warn);color:var(--warnink);font-size:13px}
+form{display:flex;gap:8px;padding:12px 20px;border-top:1px solid var(--line);background:var(--bg)}
+form input{flex:1;min-width:0;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+form button{padding:0 20px;border:0;border-radius:10px;background:var(--acc);color:var(--bg);font:inherit;font-weight:600;cursor:pointer}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-bottom:14px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}.st b{display:block;font-size:24px;color:var(--acc)}.st span{color:var(--mute);font-size:13px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.tools input{flex:1 1 200px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card);border:1px solid var(--line)}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;text-transform:uppercase;color:var(--mute)}
+tr.row{cursor:pointer}tr.row:hover td{background:var(--accbg)}.det td{background:var(--code)}.det h4{margin:8px 0 3px;font-size:12px;text-transform:uppercase;color:var(--acc)}.det p{margin:0 0 6px}
+.err{color:#c0392b;font-size:14px}
+.me{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
+@media (max-width:760px){.app{grid-template-columns:1fr}aside{max-height:none;border-right:0;border-bottom:1px solid var(--line)}.content{max-height:none}}
+</style></head><body>
+<div class="app">
+<aside>
+  <h1>⚖️ NyayaMitra</h1>
+  <div class="me" id="me"></div>
+  <button class="btn" id="new">＋ New chat</button>
+  <h3>Saved chats</h3><div id="hist"></div>
+  <h3>Your document</h3>
+  <label class="btn alt">Upload PDF<input type="file" id="pdf" accept="application/pdf" hidden></label>
+  <div id="docstat">Rent agreement, bill or notice. Questions will also be matched against it.</div>
+  <button class="btn alt" id="rmdoc" hidden>Remove document</button>
+</aside>
+<div class="content">
+  <nav><button class="on" data-tab="chat">Chat</button><button data-tab="db">Database</button></nav>
+  <div class="tab" id="tab-chat"><div class="wrap">
+    <p class="sub">Plain-language legal information on consumer rights, tenant rights and cyber-crime. Not legal advice.</p>
+    <div class="chips" id="examples"></div><div id="chat"></div>
+  </div></div>
+  <div class="tab" id="tab-db" hidden><div class="wrap" style="max-width:980px">
+    <div class="stats" id="stats"></div>
+    <div class="tools"><input id="s" placeholder="Search the database…"><span id="areas"></span></div>
+    <table><thead><tr><th>ID</th><th>Area</th><th>Law</th><th>Section</th><th>Title</th></tr></thead><tbody id="rows"></tbody></table>
+    <p class="sub" id="count"></p>
+  </div></div>
+  <form id="f" autocomplete="off"><input id="q" placeholder="e.g. My landlord is not returning my deposit"><button>Ask</button></form>
+</div></div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+async function api(path, opts){
+  const r = await fetch("/api" + path, opts);
+  if (r.status === 401){ location.href = "/login"; throw new Error("Please log in"); }
+  if (!r.ok){ let m = "Request failed"; try{ m = (await r.json()).detail || m; }catch(e){} throw new Error(m); }
+  return r.json();
+}
+let chatId = null, docId = null;
+
+/* ---------- rendering ---------- */
+function addMsg(role, html){ const d = document.createElement("div"); d.className = "msg " + role; d.innerHTML = `<div class="bub">${html}</div>`; $("chat").appendChild(d); d.scrollIntoView({block:"nearest"}); }
+function renderBot(p){
+  const a = p.answer || {}, hits = p.doc_hits || []; let h = "";
+  if (a.status === "answered") h += esc(a.answer).split("\n\n").map(t => `<p>${t}</p>`).join("");
+  else if (hits.length) h += `<p>I couldn’t match this to the verified laws I cover, but your document has related passages.</p>`;
+  else h += `<p>${esc(a.answer)}</p>`;
+  if ((a.sources || []).length) h += `<h4>Sources</h4>` + a.sources.map(s => `<span class="src">${esc(s.law)}, ${esc(s.section)} · match ${s.score}</span>`).join("");
+  if ((a.next_steps || []).length) h += `<h4>Next steps</h4><ol>${a.next_steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>`;
+  if (a.where_to_complain) h += `<h4>Where to complain</h4><p>${esc(a.where_to_complain)}</p>`;
+  if (hits.length) h += `<h4>From your document</h4>` + hits.map(x => `<p class="q">${esc(x.text.length > 420 ? x.text.slice(0, 420) + "…" : x.text)} <span class="src">${esc(p.doc_name)}, page ${x.page} · match ${x.score}</span></p>`).join("")
+      + `<p style="font-size:13px;color:var(--mute)">These passages are quoted from your own file, not from the law.</p>`;
+  h += `<div class="disc">${esc(a.disclaimer)}</div>`;
+  addMsg("bot", h);
+}
+
+/* ---------- chat ---------- */
+async function send(question){
+  addMsg("me", esc(question));
+  try{
+    const d = await api("/ask", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({question, chat_id: chatId, doc_id: docId})});
+    chatId = d.chat_id; renderBot(d); loadChats();
+  }catch(e){ addMsg("bot", `<p class="err">${esc(e.message)}</p>`); }
+}
+$("f").addEventListener("submit", e => { e.preventDefault(); const q = $("q").value.trim(); if (q){ $("q").value = ""; send(q); } });
+["The shop refuses to refund my defective phone", "Landlord is not returning my security deposit", "I lost money in a UPI scam", "How do I get a divorce?"].forEach(t => {
+  const b = document.createElement("button"); b.className = "chip"; b.type = "button"; b.textContent = t; b.onclick = () => send(t); $("examples").appendChild(b); });
+$("new").onclick = () => { chatId = null; $("chat").innerHTML = ""; loadChats(); showTab("chat"); };
+
+/* ---------- history (from SQLite via the API) ---------- */
+async function loadChats(){
+  const list = await api("/chats"); $("hist").innerHTML = "";
+  if (!list.length){ $("hist").innerHTML = `<small style="color:var(--mute)">No saved chats yet.</small>`; return; }
+  list.forEach(c => {
+    const r = document.createElement("div"); r.className = "hi" + (c.id === chatId ? " on" : "");
+    r.innerHTML = `<button class="ho"><span>${esc(c.title)}</span><small>${esc(new Date(c.updated * 1000).toLocaleString([], {day:"numeric", month:"short", hour:"2-digit", minute:"2-digit"}))} · ${c.questions} question(s)</small></button><button class="hd" title="Delete">🗑</button>`;
+    r.children[0].onclick = () => openChat(c.id);
+    r.children[1].onclick = async () => { await api("/chats/" + c.id, {method:"DELETE"}); if (chatId === c.id){ chatId = null; $("chat").innerHTML = ""; } loadChats(); };
+    $("hist").appendChild(r);
+  });
+}
+async function openChat(id){
+  const c = await api("/chats/" + id); chatId = id; $("chat").innerHTML = ""; showTab("chat");
+  c.messages.forEach(m => m.role === "user" ? addMsg("me", esc(m.content)) : (m.payload ? renderBot(m.payload) : addMsg("bot", `<p>${esc(m.content)}</p>`)));
+  loadChats();
+}
+
+/* ---------- PDF upload ---------- */
+$("pdf").addEventListener("change", async e => {
+  const f = e.target.files[0]; if (!f) return;
+  $("docstat").textContent = "Reading “" + f.name + "”…";
+  const fd = new FormData(); fd.append("file", f);
+  try{
+    const d = await api("/upload", {method:"POST", body: fd});
+    if (!d.ok){ $("docstat").textContent = d.message; return; }
+    docId = d.doc_id; $("rmdoc").hidden = false;
+    $("docstat").textContent = `Ready: “${d.name}” (${d.pages} page${d.pages > 1 ? "s" : ""}, ${d.passages} passages). Ask a question about it.`;
+  }catch(err){ $("docstat").textContent = err.message; }
+  e.target.value = "";
+});
+$("rmdoc").onclick = async () => { if (docId) await api("/documents/" + docId, {method:"DELETE"}); docId = null; $("rmdoc").hidden = true; $("docstat").textContent = "Document removed."; };
+
+/* ---------- database tab ---------- */
+let SECTIONS = [], area = "All", term = "";
+async function loadDb(){
+  const [secs, st] = await Promise.all([api("/sections"), api("/stats")]); SECTIONS = secs;
+  const areas = Object.keys(st.areas).sort();
+  $("stats").innerHTML = [[st.sections, "Entries"], [areas.length, "Areas"], [st.laws, "Laws"], [st.chats, "Saved chats"]]
+    .concat(areas.map(a => [st.areas[a], a])).map(([n, l]) => `<div class="st"><b>${n}</b><span>${esc(l)}</span></div>`).join("");
+  $("areas").innerHTML = ""; ["All", ...areas].forEach(a => { const b = document.createElement("button"); b.className = "chip" + (a === area ? " on" : ""); b.textContent = a;
+    b.onclick = () => { area = a; [...$("areas").children].forEach(c => c.classList.toggle("on", c === b)); renderDb(); }; $("areas").appendChild(b); $("areas").append(" "); });
+  renderDb();
+}
+function renderDb(){
+  const list = SECTIONS.filter(e => (area === "All" || e.area === area) && (!term || (e.title + e.text + e.section + e.law).toLowerCase().includes(term)));
+  $("rows").innerHTML = list.map(e => `<tr class="row"><td><code>${esc(e.id)}</code></td><td>${esc(e.area)}</td><td>${esc(e.law)}</td><td>${esc(e.section)}</td><td>${esc(e.title)}</td></tr>
+    <tr class="det" hidden><td colspan="5"><h4>Text</h4><p>${esc(e.text)}</p><h4>Next steps</h4><ol>${(e.next_steps || []).map(s => `<li>${esc(s)}</li>`).join("")}</ol>
+    <h4>Authority</h4><p>${esc(e.authority)}</p><h4>Source / status</h4><p>${esc(e.source)} · ${esc(e.verified_on)}</p></td></tr>`).join("");
+  document.querySelectorAll("tr.row").forEach(r => r.onclick = () => { const d = r.nextElementSibling; d.hidden = !d.hidden; });
+  $("count").textContent = `Showing ${list.length} of ${SECTIONS.length} entries. Click a row for full details. Data is read live from the SQLite database.`;
+}
+$("s").addEventListener("input", e => { term = e.target.value.toLowerCase(); renderDb(); });
+
+/* ---------- tabs ---------- */
+function showTab(t){
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
+  $("tab-chat").hidden = t !== "chat"; $("tab-db").hidden = t !== "db"; $("f").hidden = t !== "chat";
+  if (t === "db") loadDb().catch(e => $("count").textContent = e.message);
+}
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
+async function loadMe(){
+  try{
+    const u = await api("/me");
+    $("me").innerHTML = `<span>👤 ${esc(u.name)}</span><button class="hd" id="logout" style="padding:4px 10px">Log out</button>`;
+    $("logout").onclick = async () => { await fetch("/api/logout", {method:"POST"}); location.href = "/login"; };
+  }catch(e){}
+}
+loadMe(); loadChats().catch(() => {});
+</script></body></html>

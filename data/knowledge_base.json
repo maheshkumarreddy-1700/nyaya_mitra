@@ -1,0 +1,434 @@
+[
+ {
+  "id": "cpa-2-10",
+  "area": "Consumer",
+  "law": "Consumer Protection Act, 2019",
+  "section": "Section 2(10)",
+  "title": "What counts as a defect",
+  "text": "A defect means any fault, imperfection or shortcoming in the quality, quantity, potency, purity or standard of goods that is required by law or claimed by the seller. A product that is faulty, damaged, or does not match what the seller promised is a defective product.",
+  "next_steps": [
+   "Keep the bill, warranty card and photos of the defect.",
+   "Send the seller a written complaint asking for repair, replacement or refund.",
+   "If unresolved, call the National Consumer Helpline (1915) or file a complaint on e-Daakhil."
+  ],
+  "authority": "National Consumer Helpline 1915 / e-Daakhil portal",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "cpa-39",
+  "area": "Consumer",
+  "law": "Consumer Protection Act, 2019",
+  "section": "Section 39",
+  "title": "Relief a consumer can get",
+  "text": "If the Consumer Commission finds a defect in goods or a deficiency in service, it can order the seller to remove the defect, replace the goods, refund the price paid, and pay compensation. This is the legal basis for asking for a refund or replacement of a defective product.",
+  "next_steps": [
+   "Ask for refund or replacement in writing first.",
+   "Mention that you will approach the Consumer Commission if it is refused.",
+   "File the complaint with proof of purchase and your written requests."
+  ],
+  "authority": "District Consumer Disputes Redressal Commission",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "cpa-35",
+  "area": "Consumer",
+  "law": "Consumer Protection Act, 2019",
+  "section": "Section 35",
+  "title": "How to file a consumer complaint",
+  "text": "A consumer can file a complaint with the District Consumer Commission about defective goods, deficient services, unfair trade practices or overcharging. Complaints can be filed in person, by post or electronically. This includes complaints about e-commerce purchases such as online orders that were not delivered or refunds that were refused.",
+  "next_steps": [
+   "Write down the facts, dates and amount involved.",
+   "Collect invoice, order ID, chats and emails with the seller.",
+   "File online on e-Daakhil or at the District Commission office."
+  ],
+  "authority": "District Consumer Commission / e-Daakhil",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "cpa-69",
+  "area": "Consumer",
+  "law": "Consumer Protection Act, 2019",
+  "section": "Section 69",
+  "title": "Time limit to complain",
+  "text": "A consumer complaint should generally be filed within two years from the date the cause of action arose, such as the date of purchase or the date the refund was refused. A late complaint may be accepted only if there is sufficient reason for the delay.",
+  "next_steps": [
+   "Note the date the problem started.",
+   "File well within two years.",
+   "If late, include a written explanation for the delay."
+  ],
+  "authority": "District Consumer Commission",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "mta-11",
+  "area": "Tenancy",
+  "law": "Model Tenancy Act, 2021 (reference only; state laws apply)",
+  "section": "Section 11",
+  "title": "Security deposit",
+  "text": "Under the Model Tenancy Act, the security deposit for a residential property should not be more than two months of rent. The landlord should return the deposit when the tenant vacates, after adjusting only genuine dues such as unpaid rent or damage. State tenancy laws may differ, so the local law should be checked.",
+  "next_steps": [
+   "Take photos of the house when you vacate and keep the rent agreement.",
+   "Send the landlord a written request to return the deposit with a deadline.",
+   "If ignored, send a legal notice and approach the Rent Authority or civil court as per your state law."
+  ],
+  "authority": "State Rent Authority / civil court; free legal aid via District Legal Services Authority",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "mta-21",
+  "area": "Tenancy",
+  "law": "Model Tenancy Act, 2021 (reference only; state laws apply)",
+  "section": "Section 21",
+  "title": "Eviction of a tenant",
+  "text": "A landlord cannot simply throw out a tenant, cut off electricity or water, or lock the house. Eviction is allowed only on specific grounds such as non-payment of rent or misuse of the property, and it must go through the Rent Authority or court, usually after a written notice. Forcing a tenant out without this process is not allowed.",
+  "next_steps": [
+   "Do not sign anything under pressure.",
+   "Ask for the eviction notice in writing and check the reason given.",
+   "Contact the Rent Authority, a lawyer or the District Legal Services Authority."
+  ],
+  "authority": "State Rent Authority / District Legal Services Authority (NALSA helpline 15100)",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "mta-rent",
+  "area": "Tenancy",
+  "law": "Model Tenancy Act, 2021 (reference only; state laws apply)",
+  "section": "General provisions (rent agreement)",
+  "title": "Rent agreement and rent disputes",
+  "text": "A written rent agreement should state the rent, the deposit, the duration and who pays for repairs. Rent can be increased only as agreed in the agreement or after proper written notice. In a rent dispute, the agreement is the main proof of what was promised.",
+  "next_steps": [
+   "Keep a signed copy of the rent agreement and rent payment receipts.",
+   "Raise the dispute in writing.",
+   "Approach the Rent Authority if it is not settled."
+  ],
+  "authority": "State Rent Authority",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "it-66d",
+  "area": "Cyber-crime",
+  "law": "Information Technology Act, 2000",
+  "section": "Section 66D",
+  "title": "Cheating by pretending to be someone online",
+  "text": "Cheating by pretending to be another person using a computer or phone is punishable. This covers online fraud such as fake bank or customer-care calls, fake UPI payment requests and phishing messages that trick a person into sending money or sharing details.",
+  "next_steps": [
+   "Call 1930 immediately; speed helps freeze the money.",
+   "Report on cybercrime.gov.in with screenshots, transaction IDs and phone numbers.",
+   "Inform your bank and block cards or UPI."
+  ],
+  "authority": "National Cyber Crime Reporting Portal (cybercrime.gov.in) / helpline 1930",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "it-66c",
+  "area": "Cyber-crime",
+  "law": "Information Technology Act, 2000",
+  "section": "Section 66C",
+  "title": "Identity theft",
+  "text": "Fraudulently using another person's password, digital signature or other unique identification is punishable. This applies when someone hacks or misuses your account, OTP or ID to act as you.",
+  "next_steps": [
+   "Change passwords and enable two-step verification.",
+   "Report on cybercrime.gov.in.",
+   "Inform the platform or bank about the misuse."
+  ],
+  "authority": "cybercrime.gov.in / helpline 1930",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "bns-318",
+  "area": "Cyber-crime",
+  "law": "Bharatiya Nyaya Sanhita, 2023",
+  "section": "Section 318",
+  "title": "Cheating",
+  "text": "Cheating means dishonestly tricking a person into handing over money or property. Scams such as fake investment schemes, online shopping fraud and UPI fraud can also fall under the cheating provisions, in addition to the Information Technology Act.",
+  "next_steps": [
+   "Preserve chats, payment proofs and links.",
+   "File a complaint on cybercrime.gov.in or at the local police station.",
+   "Ask for a copy of the complaint or FIR acknowledgement."
+  ],
+  "authority": "Local police / cybercrime.gov.in",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "it-67",
+  "area": "Cyber-crime",
+  "law": "Information Technology Act, 2000",
+  "section": "Section 67 / 66E",
+  "title": "Online harassment and obscene or private images",
+  "text": "Publishing or sharing obscene material, or capturing and sharing private images of a person without consent, is punishable under the Information Technology Act. Victims of online harassment can report the content and the person responsible.",
+  "next_steps": [
+   "Take screenshots with dates and profile links.",
+   "Report the content to the platform.",
+   "Report on cybercrime.gov.in; women can also use the National Commission for Women helpline."
+  ],
+  "authority": "cybercrime.gov.in / local police",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "cpa-2-11",
+  "area": "Consumer",
+  "law": "Consumer Protection Act, 2019",
+  "section": "Section 2(11)",
+  "title": "Deficiency in service",
+  "text": "Deficiency means any fault, imperfection, shortcoming or inadequacy in the quality, nature or manner of a service. Examples are a delayed or poor-quality repair, a bank, telecom or hospital service that is not provided as promised, or a coaching class that does not deliver what it advertised.",
+  "next_steps": [
+   "Write down what was promised and what was actually provided.",
+   "Send the service provider a written complaint with a deadline.",
+   "If it is not fixed, file a complaint with the District Consumer Commission."
+  ],
+  "authority": "National Consumer Helpline 1915 / District Consumer Commission",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "cpa-2-47",
+  "area": "Consumer",
+  "law": "Consumer Protection Act, 2019",
+  "section": "Section 2(47)",
+  "title": "Unfair trade practice",
+  "text": "An unfair trade practice includes false or misleading advertisements, selling goods that do not match the promised quality, refusing to take back defective goods or refund within the period promised, and not giving a bill or receipt for goods sold or services provided.",
+  "next_steps": [
+   "Keep screenshots or copies of the advertisement or offer.",
+   "Ask the seller in writing to honour what was advertised.",
+   "Complain on the National Consumer Helpline (1915) or file on e-Daakhil."
+  ],
+  "authority": "National Consumer Helpline 1915 / Central Consumer Protection Authority",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "cpa-18",
+  "area": "Consumer",
+  "law": "Consumer Protection Act, 2019",
+  "section": "Section 18",
+  "title": "Central Consumer Protection Authority",
+  "text": "The Central Consumer Protection Authority (CCPA) protects the rights of consumers as a class. It can act against misleading advertisements, unfair trade practices and violations affecting many consumers, order recalls of unsafe goods, and order refunds.",
+  "next_steps": [
+   "Collect proof such as the advertisement, order details and chats.",
+   "Register the complaint on the National Consumer Helpline (1915 or the INGRAM portal).",
+   "Mention if many consumers are affected by the same practice."
+  ],
+  "authority": "Central Consumer Protection Authority / National Consumer Helpline 1915",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "cpa-34",
+  "area": "Consumer",
+  "law": "Consumer Protection Act, 2019",
+  "section": "Section 34",
+  "title": "Which consumer commission to approach",
+  "text": "A consumer complaint goes to the District Consumer Commission, the State Commission or the National Commission depending on the value of the goods or services paid for. Smaller claims go to the District Commission; the exact money limits are set by rules and can change, so they should be checked before filing. A complaint can usually be filed where the consumer lives or works.",
+  "next_steps": [
+   "Add up the price you paid for the goods or service.",
+   "Check the current money limits for each commission on e-Daakhil or the consumer affairs website.",
+   "File where you live or work, usually the District Commission for everyday purchases."
+  ],
+  "authority": "District Consumer Commission / e-Daakhil portal",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "ecom-r4",
+  "area": "Consumer",
+  "law": "Consumer Protection (E-Commerce) Rules, 2020",
+  "section": "Rule 4",
+  "title": "Online shopping: refunds, returns and the grievance officer",
+  "text": "An e-commerce platform must show clear information about returns, refunds, exchange, warranty and delivery. It must appoint a grievance officer, who should acknowledge a complaint within 48 hours and resolve it within one month. A seller cannot cancel an order after accepting it, except where the order cannot be fulfilled, and a platform should not refuse a refund that is due under its own stated policy.",
+  "next_steps": [
+   "Complain to the platform's grievance officer in writing and keep the complaint number.",
+   "If there is no resolution in a month, call 1915 or use the INGRAM portal.",
+   "File a complaint on e-Daakhil with the order ID, payment proof and your messages."
+  ],
+  "authority": "Platform grievance officer / National Consumer Helpline 1915 / e-Daakhil",
+  "source": "https://consumeraffairs.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "mta-4",
+  "area": "Tenancy",
+  "law": "Model Tenancy Act, 2021 (reference only; state laws apply)",
+  "section": "Section 4",
+  "title": "Written tenancy agreement",
+  "text": "A tenancy should be recorded in a written agreement signed by the landlord and tenant. It should state the rent, the security deposit, the period, who pays for repairs and the grounds on which the tenancy can end. The landlord and tenant are expected to inform the Rent Authority about the agreement, which gives both sides a clear record in a dispute.",
+  "next_steps": [
+   "Ask for a written, signed agreement before paying a deposit.",
+   "Check the rent, deposit, notice period and repair terms.",
+   "Keep a signed copy and register or report it as your state law requires."
+  ],
+  "authority": "State Rent Authority",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "mta-8",
+  "area": "Tenancy",
+  "law": "Model Tenancy Act, 2021 (reference only; state laws apply)",
+  "section": "Section 8",
+  "title": "Rent increase",
+  "text": "Rent can be increased only as agreed in the tenancy agreement, or by mutual consent. The model law expects the landlord to give written notice in advance, which is about three months, before a revised rent takes effect. A landlord cannot raise rent suddenly or demand more than was agreed.",
+  "next_steps": [
+   "Check your agreement for any rent-increase clause.",
+   "If the landlord asks for more, ask for the request in writing with the notice period.",
+   "If you disagree, raise it in writing and approach the Rent Authority."
+  ],
+  "authority": "State Rent Authority / District Legal Services Authority",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "mta-duties",
+  "area": "Tenancy",
+  "law": "Model Tenancy Act, 2021 (reference only; state laws apply)",
+  "section": "Landlord duties (general provisions)",
+  "title": "Landlord duties: repairs, essential services and entry",
+  "text": "A landlord must carry out major repairs the agreement makes their responsibility and must not cut off essential supplies such as water or electricity to force a tenant out. A landlord should also give written notice, generally about 24 hours, before entering the rented home, except in an emergency.",
+  "next_steps": [
+   "Report the repair or problem to the landlord in writing and keep a copy.",
+   "Take dated photos of the issue.",
+   "If nothing happens, send a written notice and approach the Rent Authority."
+  ],
+  "authority": "State Rent Authority / District Legal Services Authority",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "it-43",
+  "area": "Cyber-crime",
+  "law": "Information Technology Act, 2000",
+  "section": "Section 43",
+  "title": "Unauthorised access and damage to your computer or account",
+  "text": "Accessing someone's computer, phone, account or data without permission, introducing a virus, or damaging or copying their data is an offence, and the person responsible can be made to pay compensation to the victim. This covers hacking of social media, email or bank accounts and malware sent to steal data.",
+  "next_steps": [
+   "Change passwords and turn on two-step verification immediately.",
+   "Save screenshots, login alerts and messages as proof.",
+   "Report on cybercrime.gov.in and inform the platform or bank."
+  ],
+  "authority": "cybercrime.gov.in / helpline 1930",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "it-66",
+  "area": "Cyber-crime",
+  "law": "Information Technology Act, 2000",
+  "section": "Section 66",
+  "title": "Computer-related offences (hacking with dishonest intent)",
+  "text": "If a person dishonestly or fraudulently does any act covered by Section 43, such as hacking into an account or system, it becomes a criminal offence that can lead to imprisonment or a fine, not just compensation.",
+  "next_steps": [
+   "Record what happened with dates and screenshots.",
+   "Secure your accounts and devices.",
+   "File a complaint on cybercrime.gov.in or at the cyber police station."
+  ],
+  "authority": "cybercrime.gov.in / cyber police station",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "bns-319",
+  "area": "Cyber-crime",
+  "law": "Bharatiya Nyaya Sanhita, 2023",
+  "section": "Section 319",
+  "title": "Cheating by pretending to be someone else",
+  "text": "Cheating by personation means deceiving a person by pretending to be someone else, such as a fake bank officer, a fake relative asking for emergency money, or a fake government official. It is punishable, and it often goes together with the cyber-fraud provisions of the Information Technology Act.",
+  "next_steps": [
+   "Stop communicating and do not share OTPs, PINs or passwords.",
+   "Call 1930 and report on cybercrime.gov.in with the number, messages and payment details.",
+   "Tell your bank immediately to block the transaction or card."
+  ],
+  "authority": "cybercrime.gov.in / helpline 1930 / local police",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "bns-351",
+  "area": "Cyber-crime",
+  "law": "Bharatiya Nyaya Sanhita, 2023",
+  "section": "Section 351",
+  "title": "Criminal intimidation: online threats",
+  "text": "Threatening a person with harm to their body, reputation or property, including by message, call or social media, in order to scare them or make them act against their will is criminal intimidation. Blackmail threats such as 'pay or I will post your photos' can fall here.",
+  "next_steps": [
+   "Do not delete the threats. Take screenshots with dates and profile links.",
+   "Do not pay or give in to the demand.",
+   "Report on cybercrime.gov.in or to the local police, and tell someone you trust."
+  ],
+  "authority": "cybercrime.gov.in / local police",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "bns-78",
+  "area": "Cyber-crime",
+  "law": "Bharatiya Nyaya Sanhita, 2023",
+  "section": "Section 78",
+  "title": "Stalking, including online stalking",
+  "text": "Following a person, repeatedly contacting them despite clear disinterest, or monitoring their online activity such as emails, messages and social media to harass them is stalking. The law covers both physical and online stalking.",
+  "next_steps": [
+   "Keep a dated record of every message, call and profile.",
+   "Block the person and report the accounts to the platform.",
+   "File a complaint on cybercrime.gov.in or at the local police station."
+  ],
+  "authority": "cybercrime.gov.in / local police / women's helpline 181",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "bns-356",
+  "area": "Cyber-crime",
+  "law": "Bharatiya Nyaya Sanhita, 2023",
+  "section": "Section 356",
+  "title": "Defamation: false statements that harm reputation",
+  "text": "Making or publishing false statements, in words, writing or online posts, that harm a person's reputation can be defamation. Sharing screenshots, posts or videos that falsely damage someone's name can also fall under it.",
+  "next_steps": [
+   "Save the post, link, date and the account that published it.",
+   "Report the content to the platform for removal.",
+   "Consider a legal notice and speak to a lawyer or legal aid before a court complaint."
+  ],
+  "authority": "Platform grievance officer / local police / District Legal Services Authority",
+  "source": "https://indiacode.nic.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "portal-report",
+  "area": "Cyber-crime",
+  "law": "National Cyber Crime Reporting Portal (procedure)",
+  "section": "How to report",
+  "title": "How and when to report an online crime",
+  "text": "Cyber-crimes can be reported online at cybercrime.gov.in or by calling the national helpline 1930. For money lost to fraud, report as fast as possible, because banks can sometimes freeze the money if told quickly. Keep screenshots, phone numbers, UPI or transaction IDs, links and bank statements ready when you report.",
+  "next_steps": [
+   "Call 1930 right away if money was lost.",
+   "Fill in the complaint on cybercrime.gov.in and note the acknowledgement number.",
+   "Inform your bank in writing and ask for the transaction to be blocked or reversed."
+  ],
+  "authority": "cybercrime.gov.in / helpline 1930",
+  "source": "https://cybercrime.gov.in",
+  "verified_on": "TO VERIFY"
+ },
+ {
+  "id": "rbi-liability",
+  "area": "Cyber-crime",
+  "law": "RBI circular on customer liability in unauthorised electronic banking transactions (2017)",
+  "section": "Customer liability",
+  "title": "Unauthorised UPI or card transaction: who pays",
+  "text": "Under the Reserve Bank of India's customer-protection rules, a customer generally has zero liability when an unauthorised electronic transaction happens because of the bank's fault or a third-party breach and the customer reports it within three working days. If the customer's own negligence is involved, such as sharing an OTP or PIN, the customer may have to bear the loss. Prompt reporting to the bank matters.",
+  "next_steps": [
+   "Inform your bank immediately by phone and in writing, and note the complaint number.",
+   "Ask the bank to block the card or UPI and reverse the transaction.",
+   "If the bank does not respond, escalate to the RBI Ombudsman (cms.rbi.org.in)."
+  ],
+  "authority": "Your bank / RBI Ombudsman",
+  "source": "https://rbi.org.in",
+  "verified_on": "TO VERIFY"
+ }
+]
